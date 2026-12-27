@@ -1,0 +1,13 @@
+{
+  "title": "GRID",
+  "title_id": "434D07FF",
+  "version": "0.0.0.1",
+  "discs": {
+    "1": {
+      "media_id": "7AE72D76",
+      "executables": {
+        "default.xex": "30777cb0c4b5b02e858fd2a61027d96c9178bece7db906a7628e8cf7f1d4fcd3"
+      }
+    }
+  }
+}
